@@ -1,0 +1,9 @@
+{
+  "name": "chat-server",
+  "version": "1.0.0",
+  "main": "server-chat.js",
+  "type": "module",
+  "dependencies": {
+    "ws": "^8.17.0"
+  }
+}
